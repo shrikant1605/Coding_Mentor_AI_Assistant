@@ -38,7 +38,7 @@ public class MainActivity extends AppCompatActivity {
     private List<Message> messages;
     private MessageAdapter adapter;
     private OkHttpClient client;
-    private static final String API_KEY = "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";
+    private static final String API_KEY = "KEY REMOVED";
     private static final String API_URL = "https://api.groq.com/openai/v1/chat/completions";
 
     @Override
